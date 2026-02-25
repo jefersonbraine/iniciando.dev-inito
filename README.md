@@ -292,8 +292,6 @@ Criador da Iniciando.dev
 
 <br /><br />
 
-Se esse projeto te inspirou, deixa uma ⭐ — significa muito!
-
 <br /><br />
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=f97316&height=120&section=footer&text=iniciando.dev&fontSize=24&fontColor=ffffff&fontAlignY=65&animation=fadeIn)
