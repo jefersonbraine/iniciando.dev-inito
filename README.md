@@ -232,9 +232,9 @@ inito/
 ✅  Mentor com IA integrada (Groq)
 ✅  Observabilidade e health check
 ✅  Arquitetura modular com Cogs
-🔄  Code Formatter automático          ← em desenvolvimento
+✅  Code Formatter automático         
+🔄  Dashboard web para moderadores  ← em desenvolvimento
 ⬜  Moderador Autônomo com IA
-⬜  Dashboard web para moderadores
 ```
 
 <br />
